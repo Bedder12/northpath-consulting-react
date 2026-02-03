@@ -32,8 +32,8 @@ export default function Services() {
             </h1>
 
             <p className="mt-4 text-lg text-blue-100">
-              Vi stärker företag med rätt ekonomisk kompetens kvalificerade och välrenommerade ekonomer
-              som skapar värde på både kort och lång sikt.
+              Vi stärker företag med rätt kompetens, kvalificerade och välrenommerade kandidater
+              som skapar värde från dag ett.
             </p>
           </motion.div>
         </div>
@@ -49,9 +49,9 @@ export default function Services() {
           </p>
 
           <p>
-            Flera av våra konsulter har akademiska meriter från Handelshögskolan och andra ledande universitet,
-            ofta med dubbla kandidater eller masterutbildningar, kombinerat med mångårig erfarenhet från
-            nyckelroller inom näringslivet.
+            Flera av våra konsulter har akademiska meriter från ledande universitet, ofta med dubbla
+            kandidat- eller masterutbildningar, kombinerat med mångårig erfarenhet från nyckelroller inom
+            näringslivet.
           </p>
 
           <p>
@@ -77,23 +77,25 @@ export default function Services() {
             </h2>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Att hitta rätt kompetens ska inte ta tid det ska ge resultat.
+              Att hitta rätt kompetens ska inte ta tid. Det ska ge resultat.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              På North Path Consulting erbjuder vi skräddarsydda, erfarna och kvalificerade ekonomer som snabbt
-              kan kliva in och bidra där behovet är som störst.
+              På North Path Consulting erbjuder vi skräddarsydda och kvalificerade konsulter som snabbt kan
+              kliva in och bidra där behovet är som störst. Våra uppdrag omfattar främst akademiska profiler
+              med stark analytisk och verksamhetsnära kompetens.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Vi arbetar nära både kund och konsult för att säkerställa en perfekt matchning där kompetens,
-              personlighet och engagemang möts. Våra konsulter är handplockade många med akademiska
-              meriter från ledande universitet och lång erfarenhet från roller inom finans, bank och ekonomi.
+              Vi arbetar nära både kund och konsult för att säkerställa en matchning där kompetens,
+              personlighet och engagemang samverkar. Våra konsulter är handplockade och har ofta akademiska
+              meriter från ledande universitet samt gedigen erfarenhet från kvalificerade roller inom analys,
+              styrning och verksamhetsutveckling.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
               Oavsett om ni behöver en tillfällig förstärkning, en längre insats eller en permanent lösning levererar
-              vi konsulter som skapar värde från dag ett, med fokus på trygghet, kvalitet och resultat.
+              vi konsulter som skapar värde från dag ett med fokus på kvalitet, trygghet och resultat.
             </p>
 
             <Link
@@ -128,7 +130,8 @@ export default function Services() {
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
-              Vi ser till att rätt person hamnar på rätt plats med kompetens, prestation och affärsförståelse.
+              Vi ser till att rätt kandidat hamnar på rätt plats, med kompetens, prestation och affärsförståelse
+              som matchar era mål.
             </p>
 
             <Link
@@ -159,12 +162,12 @@ export default function Services() {
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Strategi & rådgivning</h2>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Vi hjälper er att stärka den finansiella styrningen och skapa en hållbar ekonomisk strategi.
+              Stärk styrningen och skapa en hållbar strategi genom rådgivning, analys och rätt kompetens.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
-              Genom rådgivning, utbildning och rätt kompetens både strategisk och operativ får ni bättre kontroll
-              över lönsamhet, risk och tillväxt.
+              Vi hjälper er att skapa långsiktigt värde genom att kombinera affärsförståelse med insikter och
+              praktiskt genomförande.
             </p>
 
             <Link
@@ -188,11 +191,11 @@ export default function Services() {
       {/* CTA */}
       <div className="bg-blue-950 py-20 text-center text-white">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">
-          Rätt ekonomisk kompetens när ni behöver den
+          Rätt kompetens när ni behöver den
         </h2>
 
         <p className="max-w-2xl mx-auto text-blue-200 mb-8">
-          Vi erbjuder kvalificerade ekonomer som skapar värde, trygghet och långsiktig tillväxt från dag ett.
+          Vi erbjuder kvalificerade kandidater som skapar värde, trygghet och långsiktig tillväxt.
         </p>
 
         <Link

@@ -123,7 +123,7 @@ export default function Contact() {
         <ContactCard
           icon={<Phone size={32} className="mx-auto text-blue-700" />}
           title="Telefon"
-          text="+46 (0)70 123 45 67"
+          text="0701629614"
         />
         <ContactCard
           icon={<Mail size={32} className="mx-auto text-blue-700" />}

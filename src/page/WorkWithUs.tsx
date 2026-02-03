@@ -99,12 +99,12 @@ export default function WorkWithUs() {
             className="max-w-xl"
           >
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">
-              Jobba som ekonomikonsult
+              Jobba som konsult
             </h1>
 
             <p className="mt-4 text-blue-100 text-base sm:text-lg max-w-xl">
-              Exklusiva uppdrag inom controlling, redovisning, finans och BI med trygghet, utveckling och
-              personlig rådgivning i centrum.
+              För dig som vill ta nästa steg som konsult. Vi erbjuder utvalda uppdrag för konsulter med
+              stark kompetens och ambition att skapa värde hos ledande organisationer.
             </p>
 
             <button
@@ -121,21 +121,21 @@ export default function WorkWithUs() {
       <div className="max-w-7xl mx-auto px-6 py-20 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-6">Varför välja NorthPath?</h2>
         <p className="text-gray-600 max-w-3xl mx-auto mb-12">
-          Vi är specialiserade på kvalificerad ekonomikompetens. Hos oss får du inte bara ett uppdrag du får
-          en långsiktig partner som förstår din karriärresa inom finance.
+          Vi är specialiserade på kvalificerad kompetens. Hos oss får du inte bara ett uppdrag du får
+          en långsiktig partner som förstår din karriärresa.
         </p>
 
         <div className="grid md:grid-cols-3 gap-10">
           {[
             {
               icon: <Users size={40} className="text-blue-700" />,
-              title: "Ekonomer som stöttar ekonomer",
+              title: "Konsulter som stöttar konsulter",
               desc: "Du matchas av konsulter med branscherfarenhet inte generella rekryterare."
             },
             {
               icon: <Briefcase size={40} className="text-blue-700" />,
               title: "Kvalificerade uppdrag",
-              desc: "Controller, redovisning, FP&A, BI roller där du gör verklig skillnad."
+              desc: "Utmanande roller där din kompetens gör verklig skillnad hos ledande organisationer."
             },
             {
               icon: <Target size={40} className="text-blue-700" />,
@@ -311,10 +311,10 @@ export default function WorkWithUs() {
       {/* CTA */}
       <div className="py-20 text-center bg-blue-950 text-white">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">
-          Ta nästa steg i din ekonomi-karriär
+          Ta nästa steg i din karriär
         </h2>
         <p className="text-blue-200 mb-8">
-          Skicka in ditt CV eller boka ett samtal så hjälper vi dig vidare mot ditt nästa uppdrag.
+          Skicka in ditt CV så återkommer vi inom kort.
         </p>
 
         <button

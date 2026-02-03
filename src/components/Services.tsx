@@ -31,8 +31,8 @@ export default function Services() {
             </h1>
 
             <p className="mt-4 text-lg text-blue-100 max-w-2xl">
-              Vi stärker företag med rätt ekonomisk kompetens – kvalificerade och 
-              välrenommerade ekonomer som skapar värde från dag ett.
+              Vi stärker företag med rätt kompetens, kvalificerade och välrenommerade
+              kandidater som skapar värde från dag ett.
             </p>
           </motion.div>
         </div>
@@ -46,7 +46,7 @@ export default function Services() {
 
         <p className="text-center text-gray-600 max-w-2xl mx-auto mb-16">
           Våra tjänster är utformade för att skapa både kortsiktigt och långsiktigt värde, 
-          trygghet och tillväxt. Vi matchar er med ekonomer som har rätt kompetens, 
+          trygghet och tillväxt. Vi matchar er med kandidater som har rätt kompetens, 
           erfarenhet och förståelse för er verksamhet.
         </p>
 
@@ -56,19 +56,19 @@ export default function Services() {
               icon: <Briefcase size={42} className="text-blue-700" />,
               title: "Konsultuthyrning (Interim)",
               desc: 
-                "Kvalificerade och erfarna ekonomer som kan stärka er organisation snabbt – för tillfälliga, längre eller kritiska behov."
+                "Kvalificerade och erfarna konsulter som snabbt kan stärka er organisation, oavsett om behovet är tillfälligt, långsiktigt eller affärskritiskt."
             },
             {
               icon: <Users size={42} className="text-blue-700" />,
               title: "Rekrytering",
               desc: 
-                "Vi ser till att rätt ekonom hamnar på rätt plats – med kompetens, prestation och affärsförståelse som matchar era mål."
+                "Vi ser till att rätt kandidat hamnar på rätt plats, med kompetens, prestation och affärsförståelse som matchar era mål."
             },
             {
               icon: <LineChart size={42} className="text-blue-700" />,
-              title: "Strategi & rådgivning",
+              title: "Strategi och rådgivning",
               desc: 
-                "Stärk den finansiella styrningen och skapa en hållbar ekonomisk strategi genom rådgivning, analys och rätt kompetens."
+                "Stärk styrningen och skapa en hållbar strategi genom rådgivning, analys och rätt kompetens."
             }
           ].map((service, i) => (
             <motion.div
@@ -103,19 +103,19 @@ export default function Services() {
                 step: "1",
                 title: "Behovsanalys",
                 desc: 
-                  "Vi börjar med att förstå ert verkliga behov – nivå, kompetens, erfarenhet och vilken typ av ekonomisk förstärkning som krävs för att skapa trygghet och stabilitet."
+                  "Vi börjar med att förstå ert faktiska behov när det gäller nivå, kompetens och erfarenhet. Tillsammans definierar vi vilken förstärkning som krävs för att skapa trygghet, stabilitet och värde i er verksamhet."
               },
               {
                 step: "2",
-                title: "Matchning & urval",
+                title: "Matchning och urval",
                 desc: 
-                  "Vi presenterar kvalificerade ekonomer med rätt kompetens och bakgrund. Våra konsulter har ofta akademiska meriter från ledande universitet och erfarenhet från finans och ekonomi."
+                  "Vi identifierar och presenterar kvalificerade kandidater med rätt kompetens och bakgrund. Våra konsulter och kandidater har ofta akademiska meriter och relevant erfarenhet från ledande verksamheter inom sina respektive områden."
               },
               {
                 step: "3",
-                title: "Leverans & partnerskap",
+                title: "Leverans och partnerskap",
                 desc: 
-                  "När uppdraget startar följer vi upp kontinuerligt och säkerställer att rätt resultat uppnås. Vi arbetar nära både kund och konsult för ett hållbart och långsiktigt samarbete."
+                  "När uppdraget startar följer vi upp kontinuerligt och säkerställer att rätt resultat uppnås. Vi arbetar nära både kund och kandidat för att bygga ett långsiktigt och hållbart samarbete."
               }
             ].map((step, i) => (
               <motion.div
@@ -141,12 +141,12 @@ export default function Services() {
       {/* CTA SECTION — UPDATED */}
       <div className="max-w-6xl mx-auto px-6 py-20 text-center">
         <h2 className="text-3xl font-bold text-gray-900 mb-6">
-          Behöver ni stärka er ekonomifunktion?
+          Behöver ni stärka er organisation?
         </h2>
 
         <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-          Oavsett om ni behöver en interimsekonom snabbt eller planerar en långsiktig rekrytering 
-          finns vi här för att hjälpa er hitta rätt ekonomisk kompetens.
+          Oavsett om ni behöver en interimslösning snabbt eller planerar en långsiktig rekrytering
+          hjälper vi er att hitta rätt kompetens.
         </p>
 
         <a

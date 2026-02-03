@@ -4,10 +4,10 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
         <div>
           <h2 className="text-4xl font-bold mb-6">
-            Sätt människor i rörelse <br /> tillsammans med oss
+            Sätt rätt kompetens i rörelse <br /> tillsammans med oss
           </h2>
           <p className="text-gray-200 mb-6">
-            Fyll i formuläret så kontaktar vi dig inom kort.
+            Fyll i formuläret så återkommer vi inom kort.
           </p>
 
           <form className="space-y-4">

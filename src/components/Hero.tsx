@@ -96,13 +96,13 @@ export default function Hero() {
           <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold leading-tight">
             Vi stärker företag<br />
             <span className="text-blue-300">
-              med rätt ekonomisk kompetens.
+              med rätt kompetens.
             </span>
           </h1>
 
           <p className="mt-4 sm:mt-6 text-base sm:text-lg text-blue-100 leading-relaxed">
-            På North Path Consulting erbjuder vi kvalificerade och välrenommerade ekonomer 
-            som skapar värde. Rätt ekonom till rätt uppdrag – interim, projekt eller rekrytering.
+            På North Path Consulting erbjuder vi kvalificerade och välrenommerade kandidater
+            som skapar värde. Rätt kandidat till rätt uppdrag inom interim, projekt och rekrytering.
           </p>
 
           {/* CTA BUTTONS (stack on mobile) */}
