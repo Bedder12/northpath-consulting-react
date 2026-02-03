@@ -32,7 +32,7 @@ export default function ForCompanies() {
             className="max-w-xl text-center sm:text-left"
           >
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-white leading-tight">
-              Rätt ekonomisk kompetens<br />när ni behöver den.
+              Rätt kompetens<br />när ni behöver den.
             </h1>
 
             <p className="mt-4 text-blue-100 text-base sm:text-lg max-w-lg">
@@ -70,8 +70,8 @@ export default function ForCompanies() {
           Våra tjänster
         </h2>
         <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 text-sm sm:text-base">
-          Ekonomikonsulter & rekrytering för bolag i tillväxt – från scale-ups till
-          etablerade företag som behöver förstärka sina ekonomiteam.
+          Konsulter och rekrytering för bolag i tillväxt, från scale ups till etablerade företag som behöver
+          stärka sina team med rätt kompetens.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-10">
@@ -232,7 +232,7 @@ export default function ForCompanies() {
       {/* CTA */}
       <div className="bg-blue-950 py-16 sm:py-20 text-center text-white px-4">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
-          Stärk ert ekonomiteam med rätt kompetens.
+          Stärk ert team med rätt kompetens.
         </h2>
         <p className="text-blue-200 text-sm sm:text-base mb-8">
           Vi presenterar kandidater inom 48–72 timmar.

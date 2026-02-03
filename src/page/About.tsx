@@ -29,8 +29,8 @@ export default function About() {
               Om NorthPath Consulting
             </h1>
             <p className="mt-4 text-lg text-blue-100 max-w-xl">
-              Vi är specialister inom ekonomi, controlling och verksamhetsutveckling 
-              och hjälper företag bygga stabila, datadrivna och framgångsrika organisationer.
+              Vi matchar organisationer med konsulter som har rätt kompetens, erfarenhet och akademisk
+              bakgrund för att skapa hållbara samarbeten och resultat.
             </p>
           </motion.div>
         </div>
@@ -44,13 +44,13 @@ export default function About() {
           </h2>
 
           <p className="text-lg text-gray-600 leading-relaxed mb-6">
-            Ekonomifunktionen är hjärtat i varje organisation. När rätt kompetens finns på plats 
-            blir beslut skarpare, prognoser mer tillförlitliga och verksamheten mer lönsam.
+            Rätt kompetens är avgörande för varje organisations utveckling. När rätt personer finns på plats
+            blir besluten bättre, riktningen tydligare och verksamheten starkare.
           </p>
 
           <p className="text-lg text-gray-600 leading-relaxed mb-6">
             Vår filosofi bygger på kvalitet, transparens och långsiktighet. Vi matchar företag 
-            med konsulter och kandidater som inte bara har rätt teknisk kompetens utan även 
+            med konsulter och kandidater som inte bara har rätt teknisk kompetens, utan även
             förståelse för affären, människorna och organisationens mål.
           </p>
 

@@ -21,9 +21,9 @@ const tabs: Tab[] = [
   {
     id: "companies",
     label: "För Företag",
-    heading: "Rätt ekonomisk kompetens när ni behöver den",
+    heading: "Rätt kompetens när ni behöver den",
     text:
-      "På North Path Consulting vet vi att varje företag har unika behov. Därför matchar vi er med kvalificerade ekonomer med branscherfarenhet och skräddarsydd kompetens.",
+      "På North Path Consulting vet vi att varje företag har unika behov. Därför matchar vi er med kvalificerade kandidater med branscherfarenhet och skräddarsydd kompetens.",
     image: kompetens,
   },
   {
